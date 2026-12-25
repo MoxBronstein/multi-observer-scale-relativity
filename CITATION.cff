@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use the preprints, figures, datasets, or simulation code from this repository, please cite this work using the metadata below."
+title: "Multi-Observer Scale Relativity: Conservation-Law Consensus, Finite-Resource Wigner's Friend, and Local Friendliness Phase Transitions"
+type: software
+authors:
+  - family-names: "Bronstein"
+    given-names: "Mox"
+version: "1.0.0"
+# doi: "10.5281/zenodo.PENDING"  # Populate after Zenodo release minting
+date-released: "2026-12-25"
+license: "MIT"
+keywords:
+  - Wigner's friend
+  - Local Friendliness
+  - Extended Wigner's Friend Scenario
+  - quantum reference frames
+  - Wigner-Araki-Yanase theorem
+  - decoherence-free subspaces
+  - autonomous quantum clocks
+  - quantum Zeno effect
+  - Universal Lindblad Equation
+  - no-signaling
+references:
+  - type: software
+    authors:
+      - family-names: "Bronstein"
+        given-names: "Mox"
+    title: "Scale Relativity of Finite Quantum Observers: Conservation-Law Amplification, Autonomous Clock Backaction, and Local Thermodynamic Causality"
+    doi: "10.5281/zenodo.25604910"
+    year: 2026

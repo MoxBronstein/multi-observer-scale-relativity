@@ -1,0 +1,27 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# LaTeX build intermediates (keep .tex and compiled .pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+
+# OS & Google Drive sync metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.tmp.drivedownload/
+.tmp.driveupload/
