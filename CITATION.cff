@@ -1,12 +1,19 @@
 cff-version: 1.2.0
-message: "If you use the preprints, figures, datasets, or simulation code from this repository, please cite this work using the metadata below."
+message: "If you use the preprints, figures, datasets, or simulation code from this repository, please cite either the concept DOI (all versions) or the specific immutable Zenodo version DOI below."
 title: "Multi-Observer Scale Relativity: Conservation-Law Consensus, Finite-Resource Wigner's Friend, and Local Friendliness Phase Transitions"
 type: software
 authors:
   - family-names: "Bronstein"
     given-names: "Mox"
 version: "1.0.0"
-# doi: "10.5281/zenodo.PENDING"  # Populate after Zenodo release minting
+doi: "10.5281/zenodo.25628930"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25628930"
+    description: "Zenodo concept DOI representing all versions (always resolves to the latest release)."
+  - type: doi
+    value: "10.5281/zenodo.25628931"
+    description: "Zenodo immutable snapshot DOI for release v1.0.0."
 date-released: "2026-12-25"
 license: "MIT"
 keywords:

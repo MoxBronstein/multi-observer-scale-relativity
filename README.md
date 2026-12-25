@@ -3,6 +3,7 @@
 
 **Author:** Mox Bronstein
 
+[![DOI](https://zenodo.org/badge/github/1511328678.svg)](https://doi.org/10.5281/zenodo.25628930)
 [![Paper 1 Sister DOI](https://img.shields.io/badge/Paper%201%20DOI-10.5281%2Fzenodo.25604910-1b4f72.svg)](https://doi.org/10.5281/zenodo.25604910)
 [![Preprint EN](https://img.shields.io/badge/Preprint-English%20PDF-1b4f72.svg)](papers/multi_observer/manuscript_en.pdf)
 [![Preprint ZH](https://img.shields.io/badge/Preprint-中文版%20PDF-a93226.svg)](papers/multi_observer/manuscript_zh.pdf)
@@ -114,8 +115,10 @@ This repository documents an open human–AI collaborative study in quantum foun
 
 ---
 
-## License & Sister Project
+## License, Citation & Sister Project
 
 All simulation, plotting, and reproduction code is licensed under the [MIT License](LICENSE) (Copyright © 2026 Mox Bronstein). All preprints and figures under `papers/` are licensed under [CC BY 4.0](papers/LICENSE-CC-BY-4.0.txt) (see [`LICENSE-SCOPE.md`](LICENSE-SCOPE.md)).
+
+To cite Paper 2 as a whole (always resolving to the latest release), use the Zenodo concept DOI [`10.5281/zenodo.25628930`](https://doi.org/10.5281/zenodo.25628930); to cite the immutable `v1.0.0` archival snapshot, use [`10.5281/zenodo.25628931`](https://doi.org/10.5281/zenodo.25628931) (see [`CITATION.cff`](CITATION.cff) and Zenodo's **Versions** panel).
 
 - **Paper 1 (Single-Observer Framework)**: *Scale Relativity of Finite Quantum Observers: Conservation-Law Amplification, Autonomous Clock Backaction, and Local Thermodynamic Causality*, Zenodo concept DOI [`10.5281/zenodo.25604910`](https://doi.org/10.5281/zenodo.25604910).
