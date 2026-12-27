@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Bronstein"
     given-names: "Mox"
-version: "1.0.1"
+version: "1.1.0"
 doi: "10.5281/zenodo.25628930"
 identifiers:
   - type: doi
@@ -14,7 +14,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25628931"
     description: "Zenodo immutable snapshot DOI for release v1.0.0."
-date-released: "2026-12-25"
+date-released: "2026-12-27"
 license: "MIT"
 keywords:
   - Wigner's friend

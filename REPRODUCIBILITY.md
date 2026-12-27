@@ -12,14 +12,18 @@ This document provides machine-level traceability linking the frozen bilingual p
   - Zero-sum longitudinal $Z_2$-breaking disorder field $\hat{H}_{\mathrm{odd}}^{(Z)}$ ($\epsilon_z = 0.6$): `z_seed = 2026`.
   - 15-seed Loschmidt-echo Haar scaling ensemble ($N_R = 2\text{--}7$): deterministic seeds in `sim_stage20b_wigner_clock_reversal.py`.
   - 40-seed disorder ensemble ($N_R = 2\text{--}6$): `seeds = range(100, 140)`.
-- **Commands**:
+- **Commands (3-Tier CLI)**:
   ```bash
-  # Fast asset & 35/35 ALL_PASS verification (< 1 s)
+  # Tier 1 — Fast read-only verification of archived JSONs (35/35 KCs), 17 cross-checks, failure trails, figures, and PDFs (0.02 s; default)
   python reproduce.py --verify-only
 
-  # Full end-to-end rerun of all 6 simulation scripts + 6 publication figures (~2 min)
+  # Tier 2 — Live symbolic & small-size self-checks (no writes to locked JSONs; 0.20 s)
+  python reproduce.py --fast
+
+  # Tier 3 — Full end-to-end rerun of all 6 simulation scripts + 6 publication figures (~2 min)
   python reproduce.py --full
   ```
+  - `--fast` live checks cover `lem:bilab` (SymPy verification of the three-step sequential substitution and exact closed forms $S_{\mathrm{LF}}^{(2)}, S_{\mathrm{LF}}^{(3)}$), `thm:consensus` ($N_F=1$ shared-QRF non-kernel zero disagreement vs. unheralded finite-register computational-basis `0.0625` tail), `thm:qrf_lf` (continuum Gaussian thresholds vs. $N_S=1$ discrete Dicke ladder crossings and $N_F=2$ binomial split), and `thm:thermo_wigner` ($N_R=4$ exact 16D doublet matrix elements: parity-even selection rule, dressed collective/local ratio $\approx 4.0$, polar-decomposition visibility, and $\Gamma_+\Gamma_-=\Delta E_{\mathrm{tun}}^2$).
 
 ---
 

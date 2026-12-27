@@ -22,6 +22,7 @@ This standalone sister repository accompanies **Paper 2** of the finite-observer
 - **English Preprint (LaTeX / PDF, 54 verified refs)**: [`papers/multi_observer/manuscript_en.pdf`](papers/multi_observer/manuscript_en.pdf) ([source `.tex`](papers/multi_observer/manuscript_en.tex))
 - **中文学术预印本 (XeLaTeX / `ctexart`, 54 篇核验文献)**: [`papers/multi_observer/manuscript_zh.pdf`](papers/multi_observer/manuscript_zh.pdf) ([source `.tex`](papers/multi_observer/manuscript_zh.tex))
 - **Full Audit & Traceability Matrix**: [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)
+- **Trilogy Single-Source-of-Truth Ledgers**: [`NOTATION.md`](https://github.com/MoxBronstein/quantum-observer-scale-relativity/blob/main/docs/NOTATION.md) (unified symbols, measurement conventions & qubit budget) | [`THEOREM_LEDGER.md`](https://github.com/MoxBronstein/quantum-observer-scale-relativity/blob/main/docs/THEOREM_LEDGER.md) (Tier A/B/C formal results across Papers 1–3)
 
 ---
 
@@ -57,12 +58,17 @@ Install minimal dependencies (`numpy`, `scipy`, `matplotlib`):
 pip install -r requirements.txt
 ```
 
-**Fast verification (< 1 s)** — checks all 6 verified JSON datasets (35/35 Kill Criteria `ALL_PASS == True`), all 4 preserved failure audit trails (`*_failed.json`), all 6 publication figures (PDF + PNG), and both compiled PDFs:
+**Tier 1 — Fast read-only verification (0.02 s)** — checks all 6 verified JSON datasets (35/35 Kill Criteria `ALL_PASS == True`), 17 numerical cross-checks against `REPRODUCIBILITY.md` and `manuscript_en.tex`, all 4 preserved failure audit trails (`*_failed.json`), all 12 figure files (PDF + PNG), and both compiled PDFs (plus 0 `VERIFY-BEFORE-TAG` markers):
 ```bash
 python reproduce.py --verify-only
 ```
 
-**Full end-to-end regeneration (~2 min)** — re-runs all six simulation scripts (`20A -> 20B -> 20C -> 21A -> 21B -> 21C`) and `plot_paper2_figures.py` from scratch, then executes the verification suite:
+**Tier 2 — Live symbolic & small-size self-check (0.20 s, no writes to locked JSONs)** — runs live checks covering `lem:bilab` (SymPy three-step proof & closed forms), `thm:consensus` ($N_F=1$ non-kernel zero disagreement vs. `0.0625` tail), `thm:qrf_lf` (Gaussian thresholds vs. $N_S=1$ discrete crossings & $N_F=2$ split), and `thm:thermo_wigner` ($N_R=4$ doublet matrix elements):
+```bash
+python reproduce.py --fast
+```
+
+**Tier 3 — Full end-to-end regeneration (~2 min)** — re-runs all six simulation scripts (`20A -> 20B -> 20C -> 21A -> 21B -> 21C`) and `plot_paper2_figures.py` from scratch, then executes the verification suite:
 ```bash
 python reproduce.py --full
 ```
